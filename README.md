@@ -1,2 +1,1 @@
-Hi
 # Group-Project-Web
